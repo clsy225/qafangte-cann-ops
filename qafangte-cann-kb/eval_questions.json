@@ -1,0 +1,22 @@
+[
+  {"id": "q1", "question": "CANN 9.1 在 310B 上怎么安装 310B ops 包？", "keywords": ["ascend-cann-310b-ops", "conda", "310b-ops", "cann310b"], "in_domain": true},
+  {"id": "q2", "question": "310B 的 8 TOPS 能不能用 int8 MatMul？", "keywords": ["MatMulV2", "int8", "8 TOPS", "Cube"], "in_domain": true},
+  {"id": "q3", "question": "310B 能写自定义 AIC/MIX kernel 吗？", "keywords": ["AIC", "AICORE", "MIX", "AIV"], "in_domain": true},
+  {"id": "q4", "question": "ATC fp16 的 RMSNorm 数值不对怎么办？", "keywords": ["RmsNormCustom", "0.52475", "0.99969", "RMSNorm"], "in_domain": true},
+  {"id": "q5", "question": "W8A8 量化 ATC 报 Muls 引擎缺失怎么解决？", "keywords": ["chain-fp16", "weights-dtype fp16", "Muls"], "in_domain": true},
+  {"id": "q6", "question": "W8A16 GEMV 为什么整图 cos 低？", "keywords": ["1/256", "预缩放", "溢出", "0.958"], "in_domain": true},
+  {"id": "q7", "question": "W4 量化质量怎么提升？", "keywords": ["SmoothQuant", "group32", "0.9644", "0.9709", "v2"], "in_domain": true},
+  {"id": "q8", "question": "RopeCustom 精度如何？", "keywords": ["max_abs_err=0", "RopeCustom", "ULP"], "in_domain": true},
+  {"id": "q9", "question": "板端不装 custom opp 能跑自定义算子 OM 吗？", "keywords": ["自包含", "custom opp", "customize"], "in_domain": true},
+  {"id": "q10", "question": "0.5B W8A8 prefill 和 decode 的速度是多少？", "keywords": ["1.284", "0.136", "7.3 tok/s", "741"], "in_domain": true},
+  {"id": "q11", "question": "1.5B 的 prefill 和 decode 能同时常驻 8GB 吗？", "keywords": ["OOM", "5.01", "5.13", "双模型"], "in_domain": true},
+  {"id": "q12", "question": "为什么 RAG prompt 必须精确等于 prefill 长度？", "keywords": ["position_ids", "右对齐", "末尾", "0.591"], "in_domain": true},
+  {"id": "q13", "question": "Qwen2.5 为什么必须用 ChatML？", "keywords": ["im_start", "ChatML", "复读", "151645"], "in_domain": true},
+  {"id": "q14", "question": "3B 最优的离线方案是什么？", "keywords": ["10.064", "0.964417", "g32", "hybrid", "3.882"], "in_domain": true},
+  {"id": "q15", "question": "qafangte-cann-kb 怎么接入现有 RAG？", "keywords": ["RagFacade", "CORPUS_PATH", "INDEX_DIR", "build_index"], "in_domain": true},
+  {"id": "q16", "question": "CANN 社区有哪些和 RoPE、量化相关的任务？", "keywords": ["split_qkv_rmsnorm_mrope", "RoPE优化", "低比特量化", "MatMul INT8"], "in_domain": true},
+  {"id": "o1", "question": "郑州方特门票多少钱？", "keywords": [], "in_domain": false},
+  {"id": "o2", "question": "今天天气怎么样？", "keywords": [], "in_domain": false},
+  {"id": "o3", "question": "红烧肉怎么做？", "keywords": [], "in_domain": false},
+  {"id": "o4", "question": "世界杯冠军是谁？", "keywords": [], "in_domain": false}
+]

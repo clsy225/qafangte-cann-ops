@@ -1,0 +1,14 @@
+[
+  {
+    "op": "W4A16GemvCustom",
+    "input_desc": [
+      {"name": "x", "param_type": "input", "format": ["ND"], "type": ["float16"]},
+      {"name": "w", "param_type": "input", "format": ["ND"], "type": ["uint8"]},
+      {"name": "scale", "param_type": "input", "format": ["ND"], "type": ["float16"]}
+    ],
+    "output_desc": [
+      {"name": "y", "param_type": "output", "format": ["ND"], "type": ["float16"]}
+    ],
+    "attr": []
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "op": "RopeCustom",
+    "input_desc": [
+      {"name": "q", "param_type": "input", "format": ["ND"], "type": ["float16"]},
+      {"name": "cos", "param_type": "input", "format": ["ND"], "type": ["float16"]},
+      {"name": "sin", "param_type": "input", "format": ["ND"], "type": ["float16"]}
+    ],
+    "output_desc": [
+      {"name": "y", "param_type": "output", "format": ["ND"], "type": ["float16"]}
+    ],
+    "attr": []
+  }
+]

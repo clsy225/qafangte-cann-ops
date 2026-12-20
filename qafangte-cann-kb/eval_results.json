@@ -1,0 +1,518 @@
+{
+  "summary": {
+    "in_domain_n": 16,
+    "hit@1": "16/16",
+    "hit@5": "16/16",
+    "in_domain_refused": 0,
+    "ood": [
+      {
+        "id": "o1",
+        "top1_score": 1.0,
+        "top1": {
+          "chunk_id": "cann-0013",
+          "title": "0.5B W8A8 官方算子在线服务性能",
+          "score": 1.0
+        },
+        "refuse": true,
+        "label": "very_low"
+      },
+      {
+        "id": "o2",
+        "top1_score": 0.5,
+        "top1": {
+          "chunk_id": "cann-0011",
+          "title": "RopeCustom 的精度与形态",
+          "score": 0.5
+        },
+        "refuse": true,
+        "label": "very_low"
+      },
+      {
+        "id": "o3",
+        "top1_score": 0.9357,
+        "top1": {
+          "chunk_id": "cann-0003",
+          "title": "Ascend 310B4 硬件与 8 TOPS",
+          "score": 0.9357
+        },
+        "refuse": true,
+        "label": "very_low"
+      },
+      {
+        "id": "o4",
+        "top1_score": 0.9607,
+        "top1": {
+          "chunk_id": "cann-0019",
+          "title": "qafangte-cann-ops 包与许可",
+          "score": 0.9607
+        },
+        "refuse": true,
+        "label": "very_low"
+      }
+    ],
+    "ood_max_top1_score": 1.0,
+    "in_domain_min_top1_score": 0.9841
+  },
+  "results": [
+    {
+      "id": "q1",
+      "question": "CANN 9.1 在 310B 上怎么安装 310B ops 包？",
+      "in_domain": true,
+      "hit@1": true,
+      "hit@5": true,
+      "top1": {
+        "chunk_id": "cann-0006",
+        "title": "CANN 9.1 安装 310B ops 包（编译 310B 图必需）",
+        "score": 1.0
+      },
+      "top5_ids": [
+        "cann-0006",
+        "cann-0019",
+        "cann-0012",
+        "cann-0005",
+        "cann-0002"
+      ],
+      "mode": "rag",
+      "refuse": false,
+      "label": "high",
+      "confidence": 0.9732
+    },
+    {
+      "id": "q2",
+      "question": "310B 的 8 TOPS 能不能用 int8 MatMul？",
+      "in_domain": true,
+      "hit@1": true,
+      "hit@5": true,
+      "top1": {
+        "chunk_id": "cann-0004",
+        "title": "8 TOPS 可用：ONNX int8 MatMul → 内置 MatMulV2",
+        "score": 1.0
+      },
+      "top5_ids": [
+        "cann-0004",
+        "cann-0003",
+        "cann-0008",
+        "cann-0019",
+        "cann-0005"
+      ],
+      "mode": "rag",
+      "refuse": false,
+      "label": "high",
+      "confidence": 0.9549
+    },
+    {
+      "id": "q3",
+      "question": "310B 能写自定义 AIC/MIX kernel 吗？",
+      "in_domain": true,
+      "hit@1": true,
+      "hit@5": true,
+      "top1": {
+        "chunk_id": "cann-0005",
+        "title": "310B 不支持自定义 AIC/AICORE/MIX kernel",
+        "score": 1.0
+      },
+      "top5_ids": [
+        "cann-0005",
+        "cann-0012",
+        "cann-0019",
+        "cann-0007",
+        "cann-0006"
+      ],
+      "mode": "rag",
+      "refuse": false,
+      "label": "high",
+      "confidence": 0.9451
+    },
+    {
+      "id": "q4",
+      "question": "ATC fp16 的 RMSNorm 数值不对怎么办？",
+      "in_domain": true,
+      "hit@1": true,
+      "hit@5": true,
+      "top1": {
+        "chunk_id": "cann-0007",
+        "title": "ATC fp16 分解 RMSNorm 数值错误",
+        "score": 1.0
+      },
+      "top5_ids": [
+        "cann-0007",
+        "cann-0008",
+        "cann-0009",
+        "cann-0005",
+        "cann-0016"
+      ],
+      "mode": "rag",
+      "refuse": false,
+      "label": "high",
+      "confidence": 0.9457
+    },
+    {
+      "id": "q5",
+      "question": "W8A8 量化 ATC 报 Muls 引擎缺失怎么解决？",
+      "in_domain": true,
+      "hit@1": true,
+      "hit@5": true,
+      "top1": {
+        "chunk_id": "cann-0008",
+        "title": "W8A8 量化链 ATC 报 Muls 引擎缺失的解决",
+        "score": 1.0
+      },
+      "top5_ids": [
+        "cann-0008",
+        "cann-0004",
+        "cann-0006",
+        "cann-0007",
+        "cann-0019"
+      ],
+      "mode": "rag",
+      "refuse": false,
+      "label": "high",
+      "confidence": 0.9383
+    },
+    {
+      "id": "q6",
+      "question": "W8A16 GEMV 为什么整图 cos 低？",
+      "in_domain": true,
+      "hit@1": true,
+      "hit@5": true,
+      "top1": {
+        "chunk_id": "cann-0009",
+        "title": "W8A16 GEMV 的 fp16 部分和溢出与修复",
+        "score": 1.0
+      },
+      "top5_ids": [
+        "cann-0009",
+        "cann-0010",
+        "cann-0007",
+        "cann-0015",
+        "cann-0017"
+      ],
+      "mode": "rag",
+      "refuse": false,
+      "label": "high",
+      "confidence": 0.9216
+    },
+    {
+      "id": "q7",
+      "question": "W4 量化质量怎么提升？",
+      "in_domain": true,
+      "hit@1": true,
+      "hit@5": true,
+      "top1": {
+        "chunk_id": "cann-0010",
+        "title": "W4A16 与 SmoothQuant 的质量提升",
+        "score": 1.0
+      },
+      "top5_ids": [
+        "cann-0010",
+        "cann-0004",
+        "cann-0008",
+        "cann-0019",
+        "cann-0017"
+      ],
+      "mode": "rag",
+      "refuse": false,
+      "label": "high",
+      "confidence": 0.9214
+    },
+    {
+      "id": "q8",
+      "question": "RopeCustom 精度如何？",
+      "in_domain": true,
+      "hit@1": true,
+      "hit@5": true,
+      "top1": {
+        "chunk_id": "cann-0011",
+        "title": "RopeCustom 的精度与形态",
+        "score": 1.0
+      },
+      "top5_ids": [
+        "cann-0011",
+        "cann-0018",
+        "cann-0012",
+        "cann-0015",
+        "cann-0010"
+      ],
+      "mode": "rag",
+      "refuse": false,
+      "label": "high",
+      "confidence": 0.8607
+    },
+    {
+      "id": "q9",
+      "question": "板端不装 custom opp 能跑自定义算子 OM 吗？",
+      "in_domain": true,
+      "hit@1": true,
+      "hit@5": true,
+      "top1": {
+        "chunk_id": "cann-0012",
+        "title": "5 个算子与 OM 自包含（现场可不装 custom opp）",
+        "score": 1.0
+      },
+      "top5_ids": [
+        "cann-0012",
+        "cann-0005",
+        "cann-0008",
+        "cann-0006",
+        "cann-0019"
+      ],
+      "mode": "rag",
+      "refuse": false,
+      "label": "high",
+      "confidence": 0.9603
+    },
+    {
+      "id": "q10",
+      "question": "0.5B W8A8 prefill 和 decode 的速度是多少？",
+      "in_domain": true,
+      "hit@1": true,
+      "hit@5": true,
+      "top1": {
+        "chunk_id": "cann-0013",
+        "title": "0.5B W8A8 官方算子在线服务性能",
+        "score": 0.9841
+      },
+      "top5_ids": [
+        "cann-0013",
+        "cann-0015",
+        "cann-0016",
+        "cann-0014",
+        "cann-0009"
+      ],
+      "mode": "rag",
+      "refuse": false,
+      "label": "high",
+      "confidence": 0.891
+    },
+    {
+      "id": "q11",
+      "question": "1.5B 的 prefill 和 decode 能同时常驻 8GB 吗？",
+      "in_domain": true,
+      "hit@1": true,
+      "hit@5": true,
+      "top1": {
+        "chunk_id": "cann-0014",
+        "title": "1.5B 在 8GB 板上的内存上限（双模型 OOM）",
+        "score": 0.9841
+      },
+      "top5_ids": [
+        "cann-0014",
+        "cann-0016",
+        "cann-0015",
+        "cann-0009",
+        "cann-0013"
+      ],
+      "mode": "rag",
+      "refuse": false,
+      "label": "high",
+      "confidence": 0.9135
+    },
+    {
+      "id": "q12",
+      "question": "为什么 RAG prompt 必须精确等于 prefill 长度？",
+      "in_domain": true,
+      "hit@1": true,
+      "hit@5": true,
+      "top1": {
+        "chunk_id": "cann-0015",
+        "title": "KV/prefill 语义与精确 S prompt",
+        "score": 1.0
+      },
+      "top5_ids": [
+        "cann-0015",
+        "cann-0018",
+        "cann-0016",
+        "cann-0008",
+        "cann-0014"
+      ],
+      "mode": "rag",
+      "refuse": false,
+      "label": "high",
+      "confidence": 0.9128
+    },
+    {
+      "id": "q13",
+      "question": "Qwen2.5 为什么必须用 ChatML？",
+      "in_domain": true,
+      "hit@1": true,
+      "hit@5": true,
+      "top1": {
+        "chunk_id": "cann-0016",
+        "title": "Qwen2.5 ChatML 与 tokenizer/stop",
+        "score": 1.0
+      },
+      "top5_ids": [
+        "cann-0016",
+        "cann-0015",
+        "cann-0009",
+        "cann-0013",
+        "cann-0005"
+      ],
+      "mode": "rag",
+      "refuse": false,
+      "label": "high",
+      "confidence": 0.915
+    },
+    {
+      "id": "q14",
+      "question": "3B 最优的离线方案是什么？",
+      "in_domain": true,
+      "hit@1": true,
+      "hit@5": true,
+      "top1": {
+        "chunk_id": "cann-0017",
+        "title": "3B 离线最优与 8GB 限制",
+        "score": 1.0
+      },
+      "top5_ids": [
+        "cann-0017",
+        "cann-0009",
+        "cann-0002",
+        "cann-0014",
+        "cann-0015"
+      ],
+      "mode": "rag",
+      "refuse": false,
+      "label": "high",
+      "confidence": 0.9257
+    },
+    {
+      "id": "q15",
+      "question": "qafangte-cann-kb 怎么接入现有 RAG？",
+      "in_domain": true,
+      "hit@1": true,
+      "hit@5": true,
+      "top1": {
+        "chunk_id": "cann-0018",
+        "title": "qafangte-cann-kb 如何接入现有 RAG",
+        "score": 1.0
+      },
+      "top5_ids": [
+        "cann-0018",
+        "cann-0019",
+        "cann-0001",
+        "cann-0015",
+        "cann-0016"
+      ],
+      "mode": "rag",
+      "refuse": false,
+      "label": "high",
+      "confidence": 0.9447
+    },
+    {
+      "id": "q16",
+      "question": "CANN 社区有哪些和 RoPE、量化相关的任务？",
+      "in_domain": true,
+      "hit@1": true,
+      "hit@5": true,
+      "top1": {
+        "chunk_id": "cann-0002",
+        "title": "CANN 2026 社区任务书（与 LLM 相关方向）",
+        "score": 1.0
+      },
+      "top5_ids": [
+        "cann-0002",
+        "cann-0019",
+        "cann-0004",
+        "cann-0001",
+        "cann-0008"
+      ],
+      "mode": "rag",
+      "refuse": false,
+      "label": "high",
+      "confidence": 0.9556
+    },
+    {
+      "id": "o1",
+      "question": "郑州方特门票多少钱？",
+      "in_domain": false,
+      "hit@1": null,
+      "hit@5": null,
+      "top1": {
+        "chunk_id": "cann-0013",
+        "title": "0.5B W8A8 官方算子在线服务性能",
+        "score": 1.0
+      },
+      "top5_ids": [
+        "cann-0013",
+        "cann-0010",
+        "cann-0017",
+        "cann-0009",
+        "cann-0008"
+      ],
+      "mode": "rag",
+      "refuse": true,
+      "label": "very_low",
+      "confidence": 0.25
+    },
+    {
+      "id": "o2",
+      "question": "今天天气怎么样？",
+      "in_domain": false,
+      "hit@1": null,
+      "hit@5": null,
+      "top1": {
+        "chunk_id": "cann-0011",
+        "title": "RopeCustom 的精度与形态",
+        "score": 0.5
+      },
+      "top5_ids": [
+        "cann-0011",
+        "cann-0008",
+        "cann-0018",
+        "cann-0009",
+        "cann-0004"
+      ],
+      "mode": "rag",
+      "refuse": true,
+      "label": "very_low",
+      "confidence": 0.25
+    },
+    {
+      "id": "o3",
+      "question": "红烧肉怎么做？",
+      "in_domain": false,
+      "hit@1": null,
+      "hit@5": null,
+      "top1": {
+        "chunk_id": "cann-0003",
+        "title": "Ascend 310B4 硬件与 8 TOPS",
+        "score": 0.9357
+      },
+      "top5_ids": [
+        "cann-0003",
+        "cann-0011",
+        "cann-0009",
+        "cann-0016",
+        "cann-0019"
+      ],
+      "mode": "rag",
+      "refuse": true,
+      "label": "very_low",
+      "confidence": 0.25
+    },
+    {
+      "id": "o4",
+      "question": "世界杯冠军是谁？",
+      "in_domain": false,
+      "hit@1": null,
+      "hit@5": null,
+      "top1": {
+        "chunk_id": "cann-0019",
+        "title": "qafangte-cann-ops 包与许可",
+        "score": 0.9607
+      },
+      "top5_ids": [
+        "cann-0019",
+        "cann-0013",
+        "cann-0009",
+        "cann-0015",
+        "cann-0011"
+      ],
+      "mode": "rag",
+      "refuse": true,
+      "label": "very_low",
+      "confidence": 0.25
+    }
+  ]
+}
