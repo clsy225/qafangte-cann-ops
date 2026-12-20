@@ -49,5 +49,7 @@ OrangePi AIpro 8T（Ascend 310B4，8GB），CANN 9.1.0（310B ops），ATC `--so
 
 ## 提交记录
 
-- GitHub（待填）：<issue URL>
-- GitCode `cann/community`（待填，需登录后按 `cann/community/contributor/issue-operation.md` 提交）
+- **GitHub `Ascend/samples` #24（已提交 2026-12-20）**：<https://github.com/Ascend/samples/issues/24>
+- 公开作品仓库：<https://github.com/clsy225/qafangte-cann-ops>
+- GitCode `cann/community`（待提交，需登录后按 `cann/community/contributor/issue-operation.md` 提交；可直接复用上面的正文）
+- 说明：GitHub 上的 `Ascend/samples` 是官方镜像（更新较慢），真正的 CANN 社区在 GitCode `cann/`；issue 正文已注明希望维护者路由到合适 SIG/仓库，并附 GitCode 贡献指南链接。
